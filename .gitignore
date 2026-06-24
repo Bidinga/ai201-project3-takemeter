@@ -1,0 +1,17 @@
+# trained model artifacts (large; regenerate or download from Colab)
+takemeter-model/
+*.safetensors
+*.bin
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# secrets — never commit your Groq key
+.env
+*.key
+
+# OS
+.DS_Store
