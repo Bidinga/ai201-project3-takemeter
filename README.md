@@ -5,6 +5,8 @@ with the game*: structured **analysis**, a bare **hot take**, or an in-the-momen
 **reaction**. Fine-tuned `distilbert-base-uncased`, benchmarked against a
 zero-shot `llama-3.3-70b-versatile` baseline on the same locked test set.
 
+🎥 **Demo video:** https://www.loom.com/share/855c1f65efe44bf9a3ab272fa3b42dcc
+
 > **TL;DR result:** fine-tuned **100%** vs baseline **96.97%** on the 33-example
 > test set. The headline finding is *not* the perfect score — it's that a perfect
 > score on a subjective task means the **test set was too easy**, which §6.4
